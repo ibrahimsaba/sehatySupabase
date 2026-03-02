@@ -1,0 +1,17 @@
+# VS Code
+.vscode/
+
+# Environment files
+.env
+.env.local
+
+# Node
+node_modules/
+
+# Supabase local temp files
+supabase/.temp/
+supabase/.branches/
+supabase/.cache/
+
+# Logs
+*.log
